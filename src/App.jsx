@@ -11,10 +11,6 @@ const FAQS = [
     a: 'I specialize in video editing for AI agencies and coaches - from talking head videos and YouTube content to social clips and complete content repurposing. Whether you need longform videos or shortform social content, I deliver professional edits that grow your influence.'
   },
   {
-    q: 'What\'s included in your packages?',
-    a: 'Growth Plus includes 8 short-form videos for $320. Authority Plus includes 4 long-form videos for $400. Profit Plus combines both - 4 long-form videos plus 8 short-form videos for $600. All packages include high-quality animations, script optimization, and fast delivery.'
-  },
-  {
     q: 'How do revisions work?',
     a: 'All packages include revisions to ensure your content meets your exact vision. I work closely with you throughout the process, so most clients need minimal adjustments after the first delivery.'
   },
@@ -117,7 +113,6 @@ export default function App() {
             <div className="hidden md:flex items-center gap-6 text-sm text-white/80">
               <a href="#testimonials" className="hover:text-white transition-colors">Testimonials</a>
               <a href="#work" className="hover:text-white transition-colors">Work</a>
-              <a href="#pricing" className="hover:text-white transition-colors">Pricing</a>
               <a href="/blog/" target="_blank" rel="noopener" className="hover:text-white transition-colors">Blog</a>
               <motion.a
                 href="#contact"
@@ -163,13 +158,6 @@ export default function App() {
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   Work
-                </a>
-                <a 
-                  href="#pricing" 
-                  className="block py-3 text-white/80 hover:text-white transition-colors border-b border-white/10"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Pricing
                 </a>
                 <a 
                   href="/blog/" 
@@ -363,111 +351,6 @@ export default function App() {
             Ready to get started? Let's talk.
           </motion.a>
         </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="py-16 sm:py-20 md:py-28 px-4 sm:px-6 max-w-6xl mx-auto min-h-[100svh] flex flex-col justify-center" id="pricing" aria-labelledby="pricing-heading">
-        <h2 id="pricing-heading" className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-semibold mb-2 sm:mb-3 text-center">Simple pricing. No hidden stuff.</h2>
-        <p className="text-white/70 text-center mb-4 px-4 text-sm sm:text-base">Clear scope. No hidden fees.</p>
-        <div className="text-center mb-8 px-4 py-2 rounded-full bg-white/5 border border-white/20 max-w-fit mx-auto">
-          <p className="text-white/90 text-xs sm:text-sm font-medium">Price increase coming soon - Lock in current rates now!</p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
-          {/* Growth Plus - $320 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            whileHover={{ y: -6, scale: 1.01 }}
-            className="relative rounded-2xl p-8 border backdrop-blur bg-white/[0.04] border-white/10 hover:border-cyan-300/20 transition flex flex-col min-h-[440px]"
-          >
-            <h3 className="text-lg font-semibold">Growth Plus</h3>
-            <div className="mt-3 text-4xl font-semibold">$320</div>
-            <p className="text-xs text-white/40 mt-1">$40 per short-form video</p>
-            <ul className="mt-4 text-white/85 text-sm space-y-2 list-disc ml-5">
-              <li>8 Short-form Videos</li>
-              <li>High-Quality Animations</li>
-              <li>Script Optimization</li>
-              <li>Captions + Posting</li>
-              <li>Fast Delivery</li>
-              <li>Detailed Analytics Report</li>
-            </ul>
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.98 }}
-              className="mt-auto inline-flex items-center justify-center rounded-full bg-white text-black px-4 py-2 font-medium"
-            >
-              Get Growth Plus
-            </motion.a>
-          </motion.div>
-
-          {/* Authority Plus - $400 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.06 }}
-            whileHover={{ y: -6, scale: 1.01 }}
-            className="relative rounded-2xl p-8 border backdrop-blur bg-white/[0.04] border-white/10 hover:border-cyan-300/20 transition flex flex-col min-h-[440px]"
-          >
-            <h3 className="text-lg font-semibold">Authority Plus</h3>
-            <div className="mt-3 text-4xl font-semibold">$400</div>
-            <p className="text-xs text-white/40 mt-1">$100 per long-form video</p>
-            <ul className="mt-4 text-white/85 text-sm space-y-2 list-disc ml-5">
-              <li>4 Long-form Videos</li>
-              <li>High-Quality Animations</li>
-              <li>Script Optimization</li>
-              <li>SEO + Posting</li>
-              <li>Fast Delivery</li>
-              <li>Detailed Analytics Report</li>
-            </ul>
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.98 }}
-              className="mt-auto inline-flex items-center justify-center rounded-full bg-white text-black px-4 py-2 font-medium"
-            >
-              Get Authority Plus
-            </motion.a>
-          </motion.div>
-
-          {/* Profit Plus - $600 */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.12 }}
-            whileHover={{ y: -6, scale: 1.01 }}
-            className="relative rounded-2xl p-8 border backdrop-blur bg-white/[0.06] border-white/20 hover:border-cyan-300/20 transition shadow-[0_20px_80px_rgba(0,0,0,0.35)] overflow-visible flex flex-col min-h-[440px]"
-          >
-            <div className="absolute -top-3 right-4 text-[10px] px-2 py-1 rounded-full bg-white text-black">Popular</div>
-            <h3 className="text-lg font-semibold">Profit Plus</h3>
-            <div className="mt-3 text-4xl font-semibold">$600</div>
-            <p className="text-xs text-white/40 mt-1">$80 per long-form • $35 per short-form</p>
-            <ul className="mt-4 text-white/85 text-sm space-y-2 list-disc ml-5">
-              <li>4 Long-form Videos</li>
-              <li>8 Short-form Videos</li>
-              <li>High-Quality Animations</li>
-              <li>Script Optimization</li>
-              <li>Captions + Posting</li>
-              <li>Fast Delivery</li>
-              <li>Detailed Analytics Report</li>
-            </ul>
-            <motion.a
-              href="#contact"
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.98 }}
-              className="mt-auto inline-flex items-center justify-center rounded-full bg-gradient-to-r from-white via-blue-300 to-purple-300 text-black px-4 py-2 font-medium"
-            >
-              Get Profit Plus
-            </motion.a>
-          </motion.div>
-        </div>
-
-        <p className="text-center text-white/70 mt-10">Need something different? <motion.a whileHover={{ scale: 1.04, textShadow: '0 0 18px rgba(255,255,255,0.95)' }} href="#contact" className="text-white underline decoration-white/40">Contact me</motion.a> for a custom pack.</p>
       </section>
 
       {/* FAQ + CTA band above Contact */}

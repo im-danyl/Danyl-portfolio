@@ -26,7 +26,6 @@ export default function Portfolio() {
               <a href="/" className="hover:text-white transition-colors">Home</a>
               <a href="/#testimonials" className="hover:text-white transition-colors">Testimonials</a>
               <a href="/#work" className="hover:text-white transition-colors">Work</a>
-              <a href="/#pricing" className="hover:text-white transition-colors">Pricing</a>
               <a href="/blog/" target="_blank" rel="noopener" className="hover:text-white transition-colors">Blog</a>
               <motion.a
                 href="/#contact"
@@ -79,13 +78,6 @@ export default function Portfolio() {
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   Work
-                </a>
-                <a 
-                  href="/#pricing" 
-                  className="block py-3 text-white/80 hover:text-white transition-colors border-b border-white/10"
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Pricing
                 </a>
                 <a 
                   href="/blog/" 

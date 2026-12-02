@@ -98,51 +98,6 @@ export const CONFIG = {
       caption: 'Hayato Nakamura — Lead Control Media — San Diego, USA',
     },
   ],
-
-  // ========== PRICING PACKAGES ==========
-  pricing: {
-    growthPlus: {
-      name: 'Growth Plus',
-      price: 320,
-      perVideoCost: '$40 per short-form video',
-      features: [
-        '8 Short-form Videos',
-        'High-Quality Animations', 
-        'Script Optimization',
-        'Captions + Posting',
-        'Fast Delivery',
-        'Detailed Analytics Report'
-      ]
-    },
-    authorityPlus: {
-      name: 'Authority Plus',
-      price: 400,
-      perVideoCost: '$100 per long-form video',
-      features: [
-        '4 Long-form Videos',
-        'High-Quality Animations',
-        'Script Optimization', 
-        'SEO + Posting',
-        'Fast Delivery',
-        'Detailed Analytics Report'
-      ]
-    },
-    profitPlus: {
-      name: 'Profit Plus',
-      price: 600,
-      perVideoCost: '$80 per long-form • $35 per short-form',
-      features: [
-        '4 Long-form Videos',
-        '8 Short-form Videos',
-        'High-Quality Animations',
-        'Script Optimization',
-        'Captions + Posting', 
-        'Fast Delivery',
-        'Detailed Analytics Report'
-      ],
-      popular: true
-    }
-  }
 }
 
 // =========================================
