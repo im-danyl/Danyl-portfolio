@@ -33,6 +33,16 @@ export const CONFIG = {
       ],
     },
     {
+      id: 'short-form-edits',
+      title: 'Short-Form Edits',
+      format: 'shorts',
+      videos: [
+        { id: '6HdeRL-Ys9c', title: 'Short-Form Edit 1' },
+        { id: 'hr64ERxRfB4', title: 'Short-Form Edit 2' },
+        { id: 'WD_Sm4KIi7g', title: 'Short-Form Edit 3' },
+      ],
+    },
+    {
       title: 'Sri Lankan Corporate Videos',
       videos: [
         { id: '05OfRAvbXkg', title: 'Sri Lankan Corporate — 01' },

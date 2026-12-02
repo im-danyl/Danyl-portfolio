@@ -35,6 +35,7 @@
 
 .featured-projects__group {
   margin-top: 56px;
+  scroll-margin-top: 100px;
 }
 
 .featured-projects__group-heading {
@@ -148,6 +149,10 @@
 
 .featured-projects__caption a:hover {
   color: var(--project-accent);
+}
+
+.featured-projects__short-dialog {
+  max-width: min(26rem, calc((100dvh - 7rem) * 0.5625));
 }
 
 .featured-projects :is(button, a):focus-visible {
