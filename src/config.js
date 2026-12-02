@@ -22,28 +22,32 @@ export const CONFIG = {
   // This video shows in the main hero section
   heroVideo: 'LoIWGIfuzwc',
 
-  // ========== FEATURED VIDEOS (Main Page) ==========
-  // These show in the "Featured Projects" section on homepage
-  featuredVideos: [
-    { id: 'cvEZHouhn-k', title: 'History’s Forgotten Women Mystics', type: 'youtube' },
-    { id: 'P4BWDv6H5to', title: 'Happiness Is A Class Issue — Edith Hall', type: 'youtube' },
-    { id: 'ty2kePFI0vQ', title: 'A Time That Demands Whimsy — Katherine May', type: 'youtube' },
-    { id: 'DZH8793jBgD', title: 'Featured Instagram Reel 1', type: 'instagram', url: 'https://www.instagram.com/reel/DZH8793jBgD/' },
-    { id: 'DYt9dNWFvYO', title: 'Featured Instagram Reel 2', type: 'instagram', url: 'https://www.instagram.com/reel/DYt9dNWFvYO/' },
-    { id: 'RhsfFOnrNzY', title: 'How KOKO Is Reshaping Consumer Finance', type: 'youtube' },
-    { id: 'rjW4xUEY9kc', title: 'Cycle Pure Incense — Delivering Hope', type: 'youtube' },
-    { id: 'TViNRO9aimU', title: 'HNB Life — Rebrand & Market Share', type: 'youtube' },
-    { id: 'EXz80uw2XSU', title: 'jimmy flores' },
-    { id: 'NnDKIz9E3to', title: 'Noa buko 2' },
-    { id: 'WA7gEwXIPng', title: 'Noa Buko 1' },
-    { id: 'LoIWGIfuzwc', title: 'Danyl Portfolio' },
-    { id: '7tbAHjLh2Qw', title: 'Finance Promotion' },
-    { id: 'ORxIrKsGp_c', title: 'Bewhale' },
-    { id: '9X99i386VKI', title: 'Rylee Maiden 1' },
-    { id: '6E_5aWYvdXw', title: 'Rylee Maiden 2' },
-    { id: 'HoD7VMfPvXc', title: 'Rylee Maiden 3' },
-    { id: 'ZR32xGU4UY4', title: 'Rylee Maiden 4' },
-    { id: 'AtT4JMnXtoo', title: 'Rylee Maiden 5' },
+  // ========== FEATURED PROJECTS (Main Page) ==========
+  featuredProjects: [
+    {
+      title: 'Talking Head Videos',
+      videos: [
+        { id: 'EXz80uw2XSU', title: 'jimmy flores' },
+        { id: 'NnDKIz9E3to', title: 'Noa buko 2' },
+        { id: 'WA7gEwXIPng', title: 'Noa Buko 1' },
+      ],
+    },
+    {
+      title: 'Sri Lankan Corporate Videos',
+      videos: [
+        { id: '05OfRAvbXkg', title: 'Sri Lankan Corporate — 01' },
+        { id: 'RhsfFOnrNzY', title: 'How KOKO Is Reshaping Consumer Finance' },
+        { id: 'TViNRO9aimU', title: 'HNB Life — Rebrand & Market Share' },
+      ],
+    },
+    {
+      title: 'Podcast Videos',
+      videos: [
+        { id: 'cvEZHouhn-k', title: 'History’s Forgotten Women Mystics' },
+        { id: 'oViyMRkcJg4', title: 'Podcast — 02' },
+        { id: '6NHLuUPNpRQ', title: 'Podcast — 03' },
+      ],
+    },
   ],
 
   // ========== PORTFOLIO PAGE CONTENT ==========

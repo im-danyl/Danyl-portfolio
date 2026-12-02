@@ -1,0 +1,223 @@
+.featured-projects {
+  --project-muted: #a5a3ad;
+  --project-accent: #c9b6ff;
+  position: relative;
+  scroll-margin-top: 72px;
+  padding: 128px 0 64px;
+  background: #080809;
+  color: #f4f3f7;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.featured-projects__inner {
+  width: min(1160px, calc(100% - 80px));
+  margin-inline: auto;
+}
+
+.featured-projects__intro {
+  text-align: center;
+}
+
+.featured-projects__intro h2 {
+  margin-bottom: 16px;
+  font-size: clamp(1.875rem, 3.2vw, 2.875rem);
+  font-weight: 500;
+  line-height: 1.17;
+  letter-spacing: -0.045em;
+}
+
+.featured-projects__intro p,
+.featured-projects__count,
+.featured-projects__caption a {
+  color: var(--project-muted);
+}
+
+.featured-projects__group {
+  margin-top: 56px;
+}
+
+.featured-projects__group-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  margin-bottom: 26px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #ffffff14;
+}
+
+.featured-projects__group-heading h3 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.35;
+  letter-spacing: -0.035em;
+}
+
+.featured-projects__number {
+  color: var(--project-accent);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.featured-projects__count {
+  margin-left: auto;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.featured-projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.featured-projects__thumbnail {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid #ffffff19;
+  border-radius: 16px;
+  background: #111;
+  box-shadow: 0 6px 24px #0002;
+  cursor: pointer;
+}
+
+.featured-projects__thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s, opacity 0.3s;
+}
+
+.featured-projects__play-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(0deg, #0004, transparent 65%);
+  pointer-events: none;
+}
+
+.featured-projects__play-icon {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  padding-left: 2px;
+  border: 1px solid #ffffff60;
+  border-radius: 50%;
+  background: #18171b9c;
+  backdrop-filter: blur(10px);
+  transition: transform 0.25s, background 0.25s;
+}
+
+.featured-projects__thumbnail:hover img {
+  transform: scale(1.035);
+  opacity: 0.8;
+}
+
+.featured-projects__thumbnail:hover .featured-projects__play-icon {
+  transform: scale(1.08);
+  background: #393244cc;
+}
+
+.featured-projects__caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 18px 2px 0;
+}
+
+.featured-projects__caption h4 {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
+}
+
+.featured-projects__caption a {
+  font-size: 0.8125rem;
+  transition: color 0.2s;
+}
+
+.featured-projects__caption a:hover {
+  color: var(--project-accent);
+}
+
+.featured-projects :is(button, a):focus-visible {
+  outline: 2px solid var(--project-accent);
+  outline-offset: 5px;
+}
+
+@media (min-width: 761px) and (max-width: 1000px) {
+  .featured-projects__grid {
+    gap: 20px;
+  }
+
+  .featured-projects__group-heading h3 {
+    font-size: 1.375rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .featured-projects {
+    padding: 88px 0 48px;
+    scroll-margin-top: 48px;
+  }
+
+  .featured-projects__inner {
+    width: calc(100% - 40px);
+  }
+
+  .featured-projects__group {
+    margin-top: 40px;
+  }
+
+  .featured-projects__group-heading {
+    gap: 12px;
+    margin-bottom: 22px;
+    padding-bottom: 16px;
+  }
+
+  .featured-projects__group-heading h3 {
+    font-size: 1.3125rem;
+  }
+
+  .featured-projects__count {
+    display: none;
+  }
+
+  .featured-projects__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .featured-projects__thumbnail {
+    border-radius: 12px;
+  }
+
+  .featured-projects__caption {
+    gap: 5px;
+    padding-top: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .featured-projects__inner {
+    width: calc(100% - 32px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .featured-projects__thumbnail img,
+  .featured-projects__play-icon,
+  .featured-projects__caption a {
+    transition: none;
+  }
+}
