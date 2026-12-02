@@ -405,7 +405,7 @@ export default function App() {
             {/* Summary */}
             <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
               <h3 className="text-lg font-semibold mb-2">Summary</h3>
-              <p className="text-white/85 leading-relaxed text-sm md:text-base">Creative video editor helping executives build personal brands through social media content. Learning digital marketing while pursuing a Business Management degree to enhance strategic skills. Skilled in editing and repurposing videos for LinkedIn, YouTube, and Instagram.</p>
+              <p className="text-white/85 leading-relaxed text-sm md:text-base">I edit videos and design motion graphics for entrepreneurs, corporate brands, and editorial teams. My work spans personal-brand videos, business coverage, and podcasts, with edits tailored to YouTube, LinkedIn, and Instagram.</p>
             </div>
 
             {/* Key Competencies as chips */}
@@ -414,11 +414,11 @@ export default function App() {
               <div className="flex flex-wrap gap-2">
                 {[
                   'Video Editing',
+                  'Motion Design',
                   'Content Strategy',
-                  'Basic Motion Graphics',
-                  'Client Collaboration',
-                  'Adaptability & Learning',
-                  'Digital Marketing Basics',
+                  'Color Grading',
+                  'Graphic Design',
+                  'Social Media Editing',
                 ].map((skill) => (
                   <span key={skill} className="px-3 py-1.5 rounded-full border border-white/10 bg-white/[0.04] text-white/85 text-sm">
                     {skill}
@@ -433,32 +433,52 @@ export default function App() {
 
               {[
                 {
-                  company: 'Lead Control Media',
-                  location: 'San Diego, USA',
-                  dates: 'Apr 2023 — May 2024',
+                  company: 'Chroma Global',
+                  dates: 'Oct 2026 — Present',
                   role: 'Video Editor',
                   bullets: [
-                    'Worked with Hayato Nakamura, editing content for executive personal brands',
-                    'Repurposed long‑form videos into short‑form for LinkedIn, YouTube, Instagram',
-                    'Maintained brand consistency, clear storytelling, and strong hooks',
-                    'Helped boost engagement and visibility for high‑level clients',
+                    'Edit personal-brand videos for high-net-worth entrepreneurs worldwide, including Shark Tank investor Robert Herjavec.',
+                  ],
+                },
+                {
+                  company: 'Echelon Media & EconomyNext',
+                  location: 'Colombo, Sri Lanka',
+                  dates: '2025 — Present',
+                  role: 'Motion Designer & Video Editor',
+                  bullets: [
+                    'Produce videos and motion graphics for leading Sri Lankan corporate brands.',
+                    'Lead motion design and support video editing, color grading, and graphic design for podcasts and other editorial content.',
+                    'Coordinate production workflows and delivery timelines in ClickUp.',
                   ],
                 },
                 {
                   company: 'YouTube Lead Launch',
                   location: 'Pennsylvania, USA',
                   dates: 'Dec 2024 — Jul 2025',
-                  role: 'Video Editor',
+                  role: 'Lead Video Editor',
                   bullets: [
-                    'Worked with Rylee Maiden to launch her YouTube channel',
-                    'Edited talking‑head coaching and real estate content',
-                    'Shaped online brand presence and content strategy',
+                    'Worked with Rylee Maiden to launch her YouTube channel and shape its lead-generation content strategy.',
+                    'Edited talking-head coaching and real estate videos, using animation to explain complex topics.',
+                  ],
+                },
+                {
+                  company: 'Lead Control Media',
+                  location: 'San Diego, USA',
+                  dates: 'Apr 2023 — May 2024',
+                  role: 'Social Media Editor & Strategist',
+                  bullets: [
+                    'Worked with Hayato Nakamura to repurpose long-form content into short-form videos for executive personal brands.',
+                    'Planned and scheduled content in Metricool for LinkedIn, Instagram, and YouTube.',
+                    'Delivered 40+ video assets monthly while maintaining a consistent brand voice.',
                   ],
                 },
               ].map((job, idx) => (
                 <div key={job.company} className={idx === 0 ? '' : 'mt-6 pt-6 border-t border-white/10'}>
                   <div>
-                    <p className="text-white font-medium">{job.company} — <span className="text-white/80 font-normal">{job.location}</span></p>
+                    <h4 className="text-white font-medium">
+                      {job.company}
+                      {job.location && <> — <span className="text-white/80 font-normal">{job.location}</span></>}
+                    </h4>
                     <p className="text-white/50 text-xs mt-0.5">{job.dates}</p>
                   </div>
                   <p className="text-white/70 text-sm mt-1">{job.role}</p>
